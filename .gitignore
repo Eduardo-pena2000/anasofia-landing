@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+*.pdf
+*.mp4
+images/the-district/img-*.jpg
+images/the-district-new/
