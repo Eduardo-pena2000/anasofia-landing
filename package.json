@@ -1,6 +1,26 @@
 {
   "dependencies": {
     "pdf-export-images": "^1.2.0",
+    "serve": "^14.2.6",
     "sharp": "^0.34.5"
-  }
+  },
+  "name": "anasofia-landing",
+  "version": "1.0.0",
+  "main": "extract.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "serve ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Eduardo-pena2000/anasofia-landing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Eduardo-pena2000/anasofia-landing/issues"
+  },
+  "homepage": "https://github.com/Eduardo-pena2000/anasofia-landing#readme",
+  "description": ""
 }
